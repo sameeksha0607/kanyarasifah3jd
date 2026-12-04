@@ -1,1 +1,0 @@
-# kanyarasifah3jd
